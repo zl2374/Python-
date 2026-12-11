@@ -10,5 +10,6 @@
 -Termux
 
 ## 使用方式
+```bash
 python xxx.py
 
